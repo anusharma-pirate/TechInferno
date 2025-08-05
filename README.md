@@ -1,0 +1,2 @@
+# TechInferno
+Agrovet Retail Application
