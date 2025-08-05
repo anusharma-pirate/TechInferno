@@ -1,12 +1,15 @@
-import { Component } from '@angular/core';
+import { Component } from '@angular/core'; 
+import { Sidebar } from "./components/sidebar/sidebar"; 
 import { RouterOutlet } from '@angular/router';
+ 
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Sidebar, RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected title = 'TechInferno';
+  protected title = 'TechInferno'; 
+
 }

@@ -1,0 +1,20 @@
+.app-layout {
+  display: flex;
+  flex-direction: row;  /* Default is row, but good to be explicit */
+  height: 100vh;
+  width: 100vw;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #fafafa;
+}
+
+app-sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  background-color: #f1f1f1;
+  border-left: 1px solid #ddd;
+}
